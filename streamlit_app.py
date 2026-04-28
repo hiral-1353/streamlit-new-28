@@ -9,4 +9,4 @@ name = st.text_input("Enter your name: ")
 age = st.number_input("Enter your age")
 
 if st.button("Submit"):
-    print("Hello {name}!")
+    print(f"Hello, {name}!")
